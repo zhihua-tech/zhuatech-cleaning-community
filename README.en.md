@@ -8,6 +8,8 @@ Cleaning reservations, shift-aware dispatch, fulfillment, and collection trackin
 
 Open `/handover.html` and load the example to inspect the field contract. The self-contained browser utility accepts a UTF-8 JSON array (1 MiB, 500 rows), filters exceptions and exports CSV. No API, persistence or operational side effects. Use authorized, de-identified input. Test with `node --test test/handover.test.mjs`.
 
+**Recheck after changes:** Run the first batch, select **设为基线** and check a revised batch with the same scope. Filter by record ID, transition and current exceptions. Missing rows remain unverified and are never counted as recovered. CSV contains only the filtered rows. The baseline stays in memory until removed, both batches are cleared or the page is left.
+
 ## What it does
 
 Book one-off or recurring visits, dispatch around shifts, complete a mobile checklist, handle acceptance or rework, and record off-platform collections.
