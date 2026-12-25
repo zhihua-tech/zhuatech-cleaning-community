@@ -4,6 +4,10 @@
 
 Cleaning reservations, shift-aware dispatch, fulfillment, and collection tracking. Maintained by [ZhuaTech](https://www.zhuatech.cn/en.html), Shanghai Rujing Zhihua Information Technology Co., Ltd.
 
+## Dispatch overlap and travel buffers
+
+Open `/handover.html` and load the example to inspect the field contract. The self-contained browser utility accepts a UTF-8 JSON array (1 MiB, 500 rows), filters exceptions and exports CSV. No API, persistence or operational side effects. Use authorized, de-identified input. Test with `node --test test/handover.test.mjs`.
+
 ## What it does
 
 Book one-off or recurring visits, dispatch around shifts, complete a mobile checklist, handle acceptance or rework, and record off-platform collections.
